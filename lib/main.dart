@@ -5,9 +5,9 @@ const navy = Color(0xFF101B35), blue = Color(0xFF3478F6), mist = Color(0xFFF5F7F
 
 // EDIT THESE:
 const playStoreUrl = ''; // Google Play link, when Blue Life is published
-const apkUrl = ''; // direct link to bluelife.apk (GitHub Release)
+const apkUrl = 'https://github.com/clairebluu/bluelife-site/releases/download/v1.0.0/bluelife.apk'; // direct link to bluelife.apk (GitHub Release)
 const appVersion = '1.0.0';
-const apkSha256 = ''; // optional checksum
+const apkSha256 = '9E7422B780D21FFBAC6EADB4420611738C71A9951B1A6A6726DB8ADAB165042B'; // optional checksum
 const klairexUrl = 'https://clairebluu.github.io/Klairex-Technologies/'; // Klairex website address, once deployed
 const contactEmail = 'bluelifekt@gmail.com';
 const contactPhone = '+234 805 455 4137';
