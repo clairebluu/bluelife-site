@@ -8,7 +8,7 @@ const playStoreUrl = ''; // Google Play link, when Blue Life is published
 const apkUrl = ''; // direct link to bluelife.apk (GitHub Release)
 const appVersion = '1.0.0';
 const apkSha256 = ''; // optional checksum
-const klairexUrl = ''; // Klairex website address, once deployed
+const klairexUrl = 'https://clairebluu.github.io/Klairex-Technologies/'; // Klairex website address, once deployed
 const contactEmail = 'bluelifekt@gmail.com';
 const contactPhone = '+234 805 455 4137';
 
